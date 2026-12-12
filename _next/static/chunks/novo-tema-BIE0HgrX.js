@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-C60lm6uB.js";import{i as t}from"./framework-D_rUT4EX.js";var n=e(t(),1);function r(){return(0,n.useEffect)(()=>{if(document.getElementById(`ivac-paleta`))return;let e=document.createElement(`script`);e.id=`ivac-paleta`,e.src=`/novo-tema.js`,document.head.appendChild(e)},[]),null}export{r as default};
